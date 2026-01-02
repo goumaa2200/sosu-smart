@@ -1,7 +1,7 @@
 import streamlit as st
 
-# إعداد واجهة Sosu-smar
-st.set_page_config(page_title="Sosu Engine", page_icon="🇩🇰")
+# إعداد واجهة Sosu-smart
+st.set_page_config(page_title="Sosu-smart", page_icon="🇩🇰")
 
 st.title("🇩🇰 Sosu-smart")
 st.write("مساعد التوثيق الذكي لموظفي الرعاية في الدنمارك")
